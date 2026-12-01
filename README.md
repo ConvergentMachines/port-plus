@@ -4,6 +4,9 @@
 [![bundle][bundle-src]][bundle-href]
 [![License][license-src]][license-href]
 
+> [!IMPORTANT]
+> 🚀 **Port+ is transitioning from "@webqit/port-plus" to "@convergentmachines/port-plus".**
+
 **Port+** is an upgrade to the web's port-based messaging APIs — `MessagePort`, `MessageChannel`, `BroadcastChannel` – and an onboarding of the
 WebSocket API into the same port-based messaging model.
 
